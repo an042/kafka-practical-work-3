@@ -1,0 +1,4 @@
+go/vendor/
+go/service
+go/producer
+.DS_Store

@@ -1,0 +1,14 @@
+# Артефакты сборки
+go/producer
+go/service
+
+# Docker volumes / runtime
+*.log
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Файлы задания (не для ревью)
+assignment.html
+assignment_files/
